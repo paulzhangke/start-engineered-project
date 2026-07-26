@@ -1,0 +1,4 @@
+interface:
+  display_name: "新项目工程化启动"
+  short_description: "从产品信息建立轻量、可交接的新项目基础"
+  default_prompt: "使用 $start-engineered-project，根据我填写的产品信息完成新项目工程化启动。"
